@@ -17,7 +17,10 @@ https://www.cgtrader.com
 3. Click the Free then Create Project and select version of engine 4.18 then the content will be downloaded (1.4GB)
 ![](https://user-images.githubusercontent.com/23768684/44619591-9360b100-a8b3-11e8-9fc4-265b0bfb004b.png)
 
+![](https://user-images.githubusercontent.com/23768684/44621362-370b8a80-a8cf-11e8-9c5e-3036d4e6e8c7.png)
+
 4. launch the Unreal Editor by open LandscapeMountains.uproject
+![](https://user-images.githubusercontent.com/23768684/44621360-34109a00-a8cf-11e8-9045-e92c4f71b5a6.png)
 
 
 *** 
