@@ -15,3 +15,4 @@ ERRORS
 
 REFERENCES
 - https://github.com/Microsoft/AirSim/issues/424
+- [Unreal AirSim Setup from scratch [video]](https://www.youtube.com/watch?v=1oY8Qu5maQQ&feature=youtu.be)
