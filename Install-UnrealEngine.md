@@ -1,12 +1,10 @@
 ### Install UnrealEngine
-
-REF: https://docs.unrealengine.com/latest/INT/Platforms/Linux/BeginnerLinuxDeveloper/SettingUpAnUnrealWorkflow/1/index.html
-
-* Register for unreal engine account
+ 
+* Register for unreal engine account using same email as github account
 ```
 https://www.unrealengine.com/register
 ```
-* Link github account to unrealengine account 
+* Link github account to unrealengine account  
 ```
 https://www.unrealengine.com/account/connected
 ```
@@ -21,3 +19,9 @@ cd UnrealEngine
 ./GenerateProjectFiles.sh
 make
 ```
+
+***
+
+REF:
+- https://www.unrealengine.com/en-US/ue4-on-github
+- https://docs.unrealengine.com/latest/INT/Platforms/Linux/BeginnerLinuxDeveloper/SettingUpAnUnrealWorkflow/1/index.html
