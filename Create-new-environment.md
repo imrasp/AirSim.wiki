@@ -6,6 +6,13 @@ https://www.unrealengine.com/marketplace/store
 https://www.turbosquid.com
 https://www.cgtrader.com
 ```
+#### Make sure AirSim is built and Unreal 4.18
+
+* Open Epic Games Launcher click the Learn tab then scroll down and find Landscape Mountains
+![](https://user-images.githubusercontent.com/23768684/44619569-09184d00-a8b3-11e8-8a6b-8f730a4214bc.png)
+
+* Click the Free then Create Project and select version of engine 4.18 then the content will be downloaded (1.4GB)
+![](https://user-images.githubusercontent.com/23768684/44619591-9360b100-a8b3-11e8-9fc4-265b0bfb004b.png)
 
 *** 
 
